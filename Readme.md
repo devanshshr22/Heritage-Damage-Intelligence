@@ -3,7 +3,7 @@
 AI-based heritage damage detection and classification system using Deep Learning.
 
 ## Features
-- Damage Classification
+- Damage Classification (Crack, Surface Damage and Vegetation growth).
 - CNN-based Model
 - Image Processing
 - Heritage Masonry Analysis
@@ -15,7 +15,7 @@ AI-based heritage damage detection and classification system using Deep Learning
 - Jupyter Notebook
 
 ## Dataset
-Darbhanga Fort masonry dataset.
+Darbhanga Fort masonry dataset: https://data.mendeley.com/datasets/s6t5nn73bm/1
 
 ## Future Scope
 - Semi-supervised learning
